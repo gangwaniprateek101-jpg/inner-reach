@@ -1,0 +1,43 @@
+{
+  "kind": "build_request",
+  "title": "Add PayPal payment option for Buy Now flow",
+  "projectName": "Inner Reach",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Replace or supplement the existing 'Buy Now' PDF download button on eBook cards and the SegmentDetailPage with a PayPal payment link that directs users to pay via the PayPal address gangwani.prateek101@gmail.com. The button should open the PayPal payment page in a new tab.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Pay at paypal gangwani.prateek101@gmail.com"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A 'Buy Now' or 'Pay via PayPal' button is visible on eBook cards in EBooksPage and on the SegmentDetailPage.",
+        "Clicking the button opens a new browser tab pointing to a PayPal payment URL for gangwani.prateek101@gmail.com.",
+        "The PayPal payment link uses the standard PayPal.me or paypal.com/paypalme format with the provided email/username.",
+        "The button styling is consistent with the existing black-and-gold luxury theme.",
+        "The PDF download flow (if still desired) remains accessible or is clearly replaced by the PayPal payment option."
+      ]
+    }
+  ],
+  "constraints": [
+    "PayPal address must be exactly gangwani.prateek101@gmail.com.",
+    "Do not integrate any backend payment processing — this is a simple client-side PayPal link only.",
+    "Do not modify files in frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, or frontend/src/components/ui."
+  ],
+  "nonGoals": [
+    "No server-side payment verification or order management.",
+    "No Stripe or other payment gateway integration.",
+    "No changes to the backend Motoko actor.",
+    "No user account or purchase history tracking."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

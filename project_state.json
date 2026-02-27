@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "New project",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-replace-or-supplement-the-existing-buy-now-pdf-download-button-on-ebook-cards-and-the-segmentdetailpage-with-a-paypal-payment-link-that-directs-users-to-pay-via-the-paypal-address-gangwani-prateek101-gmail-com-the-button-should-open-the-paypal-payment-page-in-a-new-tab",
+      "title": "Replace or supplement the existing 'Buy Now' PDF download button on eBook cards and the SegmentDetailPage with a PayPal payment link that directs users to pay via the PayPal address gangwani.prateek101@gmail.com. The button should open the PayPal payment page in a new tab.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Add PayPal payment option with address gangwani.prateek101@gmail.com",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Inner Reach",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

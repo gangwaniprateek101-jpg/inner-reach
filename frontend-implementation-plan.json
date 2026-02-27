@@ -1,0 +1,30 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add PayPal payment option for Buy Now flow",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Replace or supplement the existing 'Buy Now' PDF download button on eBook cards and the SegmentDetailPage with a PayPal payment link that directs users to pay via the PayPal address gangwani.prateek101@gmail.com",
+      "acceptanceCriteria": [
+        "A 'Buy Now' or 'Pay via PayPal' button is visible on eBook cards in EBooksPage and on the SegmentDetailPage.",
+        "Clicking the button opens a new browser tab pointing to a PayPal payment URL for gangwani.prateek101@gmail.com.",
+        "The PayPal payment link uses the standard PayPal.me or paypal.com/paypalme format with the provided email/username.",
+        "The button styling is consistent with the existing black-and-gold luxury theme.",
+        "The PDF download flow (if still desired) remains accessible or is clearly replaced by the PayPal payment option."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/SegmentDetailPage.tsx",
+          "operation": "modify",
+          "description": "Replace the existing 'Buy Now' PDF download button with a 'Buy via PayPal' button that opens https://www.paypal.com/paypalme/gangwaniprateek101 in a new tab. The button should maintain the existing black-and-gold luxury theme styling (bg-gold-500 hover:bg-gold-600 text-onyx-900) and use the onClick handler to call window.open with '_blank' target. Optionally, keep a secondary 'Preview PDF' or 'Download Sample' button that triggers the existing downloadBookAsPdf function."
+        },
+        {
+          "path": "frontend/src/pages/EBooksPage.tsx",
+          "operation": "modify",
+          "description": "Add a 'Buy via PayPal' button to each eBook card in the books grid. The button should open https://www.paypal.com/paypalme/gangwaniprateek101 in a new tab using window.open('...', '_blank'). Style the button consistently with the luxury theme (bg-gold-500 hover:bg-gold-600 text-onyx-900 rounded px-4 py-2). Position the button near the existing 'Read Now' link, creating a clear call-to-action for purchasing the book. Ensure the button appears for all book cards in the list."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-replace-or-supplement-the-existing-buy-now-pdf-download-button-on-ebook-cards-and-the-segmentdetailpage-with-a-paypal-payment-link-that-directs-users-to-pay-via-the-paypal-address-gangwani-prateek101-gmail-com-the-button-should-open-the-paypal-payment-page-in-a-new-tab",
+      "featureTitle": "Replace or supplement the existing 'Buy Now' PDF download button on eBook cards and the SegmentDetailPage with a PayPal payment link that directs users to pay via the PayPal address gangwani.prateek101@gmail.com. The button should open the PayPal payment page in a new tab.",
+      "files": [
+        "frontend/src/pages/EBooksPage.tsx",
+        "frontend/src/pages/SegmentDetailPage.tsx"
+      ],
+      "components": [
+        "authorization@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

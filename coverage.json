@@ -1,0 +1,40 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-27T10:25:34.819Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 1,
+    "implemented": 1,
+    "items": [
+      {
+        "id": "REQ-1",
+        "summary": "Replace or supplement the existing 'Buy Now' PDF download button on eBook cards and the SegmentDetailPage with a PayPal payment link that directs users to pay via the PayPal address gangwani.prateek101@gmail.com. The button should open the PayPal payment page in a new tab.",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/pages/SegmentDetailPage.tsx",
+          "frontend/src/pages/EBooksPage.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/pages/SegmentDetailPage.tsx",
+          "frontend/src/pages/EBooksPage.tsx"
+        ]
+      }
+    ]
+  },
+  "changedFiles": [
+    "build-request.json",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/pages/EBooksPage.tsx",
+    "frontend/src/pages/SegmentDetailPage.tsx",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}
